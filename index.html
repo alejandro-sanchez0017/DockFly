@@ -1,0 +1,718 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#08080b">
+  <meta name="description" content="DockFly lleva una isla dinámica a Windows 10 y 11: música con luz del álbum, calendario, CPU/RAM/Wi‑Fi, avisos de apps, privacidad de cámara y micrófono y envío local desde Android hasta 512 MB.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="DockFly — Tu PC, a un gesto de distancia">
+  <meta property="og:description" content="Isla dinámica en Windows y transferencia local por gestos desde Android con DockFly Portal.">
+  <meta property="og:image" content="assets/dockfly-logo.jpg">
+  <meta name="twitter:card" content="summary">
+  <title>DockFly — Tu PC, a un gesto de distancia</title>
+  <link rel="icon" type="image/jpeg" href="assets/dockfly-logo.jpg">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="app.js"></script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#contenido">Saltar al contenido principal</a>
+
+  <div class="scroll-meter" aria-hidden="true"><span></span></div>
+  <div class="ambient-backdrop" aria-hidden="true">
+    <div class="ambient-blob blob-one"></div>
+    <div class="ambient-blob blob-two"></div>
+  </div>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#top" aria-label="DockFly, volver al inicio">
+        <span class="brand-logo-wrap">
+          <img src="assets/dockfly-logo.jpg" alt="" width="38" height="38">
+        </span>
+        <span>DockFly</span>
+        <small class="brand-badge">V10</small>
+      </a>
+
+      <button class="menu-toggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="site-nav">
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="site-nav" id="site-nav" aria-label="Navegación principal">
+        <a href="#isla-viva" data-nav-section="isla-viva">La Isla</a>
+        <a href="#funciones" data-nav-section="funciones">Funciones</a>
+        <a href="#portal" data-nav-section="portal">Portal</a>
+        <a href="#pasos" data-nav-section="pasos">Cómo empezar</a>
+        <a href="#privacidad" data-nav-section="privacidad">Privacidad</a>
+        <a class="nav-cta" href="#descargas">Descargar <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <!-- 00 / HERO -->
+    <section class="hero section-wrap">
+      <div class="hero-copy reveal" data-reveal="up">
+        <div class="eyebrow">
+          <span class="eyebrow-dot"></span>
+          <span>DOCKFLY PARA WINDOWS Y ANDROID</span>
+        </div>
+
+        <h1>
+          Tu PC.<br>
+          <span class="text-shimmer">A un gesto</span><br>
+          de distancia.
+        </h1>
+
+        <p class="hero-lede">
+          Una isla dinámica para Windows con música, calendario, rendimiento en vivo, notificaciones y testigos de cámara y micrófono, conectada a tu móvil Android con un solo gesto.
+        </p>
+
+        <div class="hero-actions">
+          <a class="button button-primary" href="#descargas">
+            Descargar DockFly <span aria-hidden="true">↗</span>
+          </a>
+          <a class="button button-quiet" href="#portal">
+            <span class="play-icon" aria-hidden="true">▶</span> Probar Portal
+          </a>
+        </div>
+
+        <div class="hero-chips" aria-label="Características principales">
+          <span>Windows 10 / 11 (x64)</span>
+          <span>Android 10+</span>
+          <span>Hasta 512 MB / archivo</span>
+          <span>Red Wi‑Fi local</span>
+          <span>Sin cuentas</span>
+        </div>
+
+        <div class="hero-footnote">
+          <span class="status-pip"></span>
+          <span>Paquete autocontenido (.NET 8 incluido) · Ligero en tu bandeja del sistema.</span>
+        </div>
+      </div>
+
+      <div class="hero-art reveal reveal-delay" data-reveal="scale" aria-label="Vista conceptual de DockFly mostrando música, auriculares y recepción de archivos en Windows">
+        <div class="orbit orbit-one"></div>
+        <div class="orbit orbit-two"></div>
+        <div class="desktop-glow"></div>
+
+        <div class="desktop-window" data-hero-window>
+          <div class="window-bar">
+            <div class="window-dots"><i></i><i></i><i></i></div>
+            <span>Escritorio · Windows</span>
+            <span class="window-time">14:26</span>
+          </div>
+
+          <div class="desktop-wallpaper"></div>
+
+          <div class="dock-island">
+            <div class="island-min">
+              <img src="assets/dockfly-logo.jpg" alt="">
+              <div>
+                <b>GUANTÁNAMO</b>
+                <small>Yapi · Spotify</small>
+              </div>
+              <span class="equalizer" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+            </div>
+            <div class="island-progress"><i></i></div>
+            <div class="island-bottom">
+              <span>0:50</span>
+              <span>2:34</span>
+            </div>
+          </div>
+
+          <div class="floating-pill headphone-pill" data-parallax-speed="-18">
+            <span class="headphone-icon" aria-hidden="true">◖</span>
+            <div>
+              <b>WH-1000XM5</b>
+              <small>Conectados · 86%</small>
+            </div>
+            <span class="battery-ring">86</span>
+          </div>
+
+          <div class="floating-pill transfer-pill" data-parallax-speed="22">
+            <span class="transfer-icon" aria-hidden="true">↗</span>
+            <div>
+              <b>Archivo recibido</b>
+              <small>foto-verano.jpg</small>
+            </div>
+            <span class="transfer-check" aria-hidden="true">✓</span>
+          </div>
+
+          <div class="window-taskbar">
+            <span class="windows-mark" aria-hidden="true">⊞</span>
+            <span class="taskbar-app"></span>
+            <span class="taskbar-app short"></span>
+            <span class="taskbar-tray" aria-hidden="true">◉　◖　▮</span>
+          </div>
+        </div>
+
+        <div class="hero-caption">
+          <span>00 / EL ESCRITORIO, CONECTADO</span>
+          <a href="#lo-esencial" class="scroll-cue">DESLIZA PARA EXPLORAR <span>↓</span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- CINTA CINÉTICA DE SCROLL -->
+    <div class="marquee-strip" aria-hidden="true">
+      <div class="marquee-track" data-scroll-marquee>
+        <span>ISLA DINÁMICA EN WINDOWS</span><i>✦</i>
+        <span>SPOTIFY, NAVEGADORES Y VLC</span><i>✦</i>
+        <span>CALENDARIO Y RENDIMIENTO</span><i>✦</i>
+        <span>TESTIGOS DE CÁMARA Y MICRÓFONO</span><i>✦</i>
+        <span>AVISOS DE WHATSAPP Y DISCORD</span><i>✦</i>
+        <span>AURICULARES BLUETOOTH</span><i>✦</i>
+        <span>PORTAL HASTA 512 MB EN WI‑FI LOCAL</span><i>✦</i>
+        <span>ISLA DINÁMICA EN WINDOWS</span><i>✦</i>
+        <span>SPOTIFY, NAVEGADORES Y VLC</span><i>✦</i>
+        <span>CALENDARIO Y RENDIMIENTO</span><i>✦</i>
+        <span>TESTIGOS DE CÁMARA Y MICRÓFONO</span><i>✦</i>
+        <span>AVISOS DE WHATSAPP Y DISCORD</span><i>✦</i>
+        <span>AURICULARES BLUETOOTH</span><i>✦</i>
+        <span>PORTAL HASTA 512 MB EN WI‑FI LOCAL</span><i>✦</i>
+      </div>
+    </div>
+
+    <!-- 01 / LO ESENCIAL -->
+    <section class="quick-facts section-wrap" id="lo-esencial" aria-label="Lo esencial" data-stagger>
+      <div class="fact-intro reveal" data-reveal="up">
+        <span class="section-index">01 — LO ESENCIAL</span>
+        <h2>Todo fluye.<br><em>Nada estorba.</em></h2>
+      </div>
+      <div class="fact reveal" data-reveal="up">
+        <span class="fact-number">01</span>
+        <h3>Cuatro páginas vivas</h3>
+        <p>Música con luz del álbum, calendario mensual, CPU/RAM/Wi‑Fi, batería y avisos arriba del todo, sin cortar tu foco.</p>
+      </div>
+      <div class="fact reveal" data-reveal="up">
+        <span class="fact-number">02</span>
+        <h3>Un gesto a cualquier borde</h3>
+        <p>Selecciona varias fotos, vídeos o archivos de hasta 512 MB en Android y lánzalos a izquierda o derecha rumbo al PC.</p>
+      </div>
+      <div class="fact reveal" data-reveal="up">
+        <span class="fact-number">03</span>
+        <h3>Token local y tu permiso</h3>
+        <p>Sesión protegida con token aleatorio en tu Wi‑Fi: el PC confirma cada archivo antes de recibir un solo byte.</p>
+      </div>
+    </section>
+
+    <!-- 02 / LA ISLA EN ACCIÓN (SCROLL INTERACTIVO STICKY) -->
+    <section class="island-showcase section-wrap" id="isla-viva" aria-labelledby="isla-viva-title">
+      <div class="section-heading reveal" data-reveal="up">
+        <div>
+          <span class="section-index">02 — LA ISLA EN VIVO</span>
+          <h2 id="isla-viva-title">Cobra vida<br><em>mientras bajas.</em></h2>
+        </div>
+        <p>Desliza hacia abajo, cambia de modo o prueba los 7 colores de acento reales de DockFly para ver cómo se transforma en tu escritorio.</p>
+      </div>
+
+      <div class="showcase-layout">
+        <div class="showcase-steps" role="tablist" aria-label="Modos de la isla dinámica">
+          <article class="showcase-step is-active" data-island-step="music" tabindex="0" role="tab" aria-selected="true">
+            <span class="step-tag">MODO 01 · MULTIMEDIA</span>
+            <h3>Tu música con la luz de cada portada</h3>
+            <p>Compatible con Spotify, Chrome, Edge, Firefox, Brave, Opera y VLC. Busca en la canción, marca favoritos, abre la app o copia título y artista.</p>
+          </article>
+
+          <article class="showcase-step" data-island-step="audio" tabindex="0" role="tab" aria-selected="false">
+            <span class="step-tag">MODO 02 · BLUETOOTH Y AVISOS</span>
+            <h3>Auriculares, USB y notificaciones limpias</h3>
+            <p>Muestra el modelo y la batería exacta de tus cascos al conectarlos, detecta memorias USB e integra avisos de WhatsApp, Telegram, Discord o Teams.</p>
+          </article>
+
+          <article class="showcase-step" data-island-step="system" tabindex="0" role="tab" aria-selected="false">
+            <span class="step-tag">MODO 03 · RENDIMIENTO Y CALENDARIO</span>
+            <h3>CPU, RAM, Wi‑Fi, batería y mes al vuelo</h3>
+            <p>Alterna entre sus páginas internas de recursos, autonomía restante o calendario mensual, y gira la rueda del ratón sobre la isla para ajustar el volumen.</p>
+          </article>
+
+          <article class="showcase-step" data-island-step="privacy" tabindex="0" role="tab" aria-selected="false">
+            <span class="step-tag">MODO 04 · PRIVACIDAD ACTIVA</span>
+            <h3>Testigos de cámara y micrófono en tiempo real</h3>
+            <p>Detecta al instante si cualquier programa activa tu webcam o tu micrófono, mostrando puntos luminosos y el nombre de la app en uso.</p>
+          </article>
+
+          <article class="showcase-step" data-island-step="portal" tabindex="0" role="tab" aria-selected="false">
+            <span class="step-tag">MODO 05 · DOCKFLY PORTAL</span>
+            <h3>Recepción segura desde Android o navegador</h3>
+            <p>Acepta o rechaza envíos de hasta 512 MB lanzados desde la app Android o mediante el portal web local del código QR, directos a Descargas.</p>
+          </article>
+        </div>
+
+        <div class="showcase-stage-wrap">
+          <div class="showcase-stage" data-active-mode="music" data-island-accent="violet">
+            <div class="stage-topbar">
+              <span class="stage-monitor-label">MONITOR PRINCIPAL · DOCKFLY V10</span>
+              <div class="stage-pills" role="group" aria-label="Selector rápido de modo">
+                <button type="button" class="stage-pill is-active" data-island-trigger="music">Música</button>
+                <button type="button" class="stage-pill" data-island-trigger="audio">Avisos</button>
+                <button type="button" class="stage-pill" data-island-trigger="system">Sistema</button>
+                <button type="button" class="stage-pill" data-island-trigger="privacy">Privacidad</button>
+                <button type="button" class="stage-pill" data-island-trigger="portal">Portal</button>
+              </div>
+            </div>
+
+            <div class="stage-screen">
+              <div class="stage-ambient"></div>
+              <div class="stage-grid-lines" aria-hidden="true"></div>
+
+              <!-- Isla Dinámica Morfable -->
+              <div class="live-island" data-live-island="music">
+                <!-- Vista 1: Música -->
+                <div class="live-panel panel-music is-current">
+                  <div class="live-music-row">
+                    <img src="assets/dockfly-logo.jpg" alt="">
+                    <div class="live-music-meta">
+                      <b>GUANTÁNAMO</b>
+                      <small>Yapi · Spotify · Luz del álbum activa</small>
+                    </div>
+                    <span class="equalizer" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+                  </div>
+                  <div class="live-music-bar"><i></i></div>
+                  <div class="live-music-controls" aria-hidden="true">
+                    <span>0:50</span>
+                    <div class="ctrl-icons"><span>♡</span><span>⏮</span><b>⏸</b><span>⏭</span></div>
+                    <span>2:34</span>
+                  </div>
+                </div>
+
+                <!-- Vista 2: Auriculares y Notificaciones -->
+                <div class="live-panel panel-audio">
+                  <div class="live-audio-row">
+                    <span class="live-audio-badge">◖</span>
+                    <div class="live-audio-meta">
+                      <b>Sony WH-1000XM5</b>
+                      <small>Conexión Bluetooth correcta · WhatsApp listo</small>
+                    </div>
+                    <div class="live-battery-pill">
+                      <span>86%</span>
+                      <i></i>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Vista 3: Rendimiento, Batería y Calendario -->
+                <div class="live-panel panel-system">
+                  <div class="live-system-row">
+                    <span class="live-sys-icon">⚡</span>
+                    <span class="live-sys-name">CPU 18% · RAM 9,4 / 16 GB</span>
+                    <div class="live-sys-track"><i></i></div>
+                    <strong class="live-sys-val">58%</strong>
+                  </div>
+                  <div class="live-system-sub">
+                    <span><i></i> 142 GB libres</span>
+                    <span><i></i> ↓ 310 Mbps</span>
+                    <span><i></i> 4 h 20 min · Lun–Dom</span>
+                  </div>
+                </div>
+
+                <!-- Vista 4: Privacidad Cámara y Micrófono -->
+                <div class="live-panel panel-privacy">
+                  <div class="live-privacy-row">
+                    <div class="live-privacy-dots" aria-hidden="true">
+                      <span class="p-dot p-cam"></span>
+                      <span class="p-dot p-mic"></span>
+                    </div>
+                    <div class="live-privacy-meta">
+                      <b>Cámara y micrófono activos</b>
+                      <small>Discord.exe · Supervisión local en vivo</small>
+                    </div>
+                    <span class="live-privacy-tag">EN USO</span>
+                  </div>
+                </div>
+
+                <!-- Vista 5: Portal -->
+                <div class="live-panel panel-portal">
+                  <div class="live-portal-top">
+                    <span class="live-portal-icon">↗</span>
+                    <div>
+                      <b>Archivo entrante · enviado desde el móvil</b>
+                      <small>clip-estudio.mp4 · 18,6 MB · ¿Quieres aceptar?</small>
+                    </div>
+                  </div>
+                  <div class="live-portal-actions">
+                    <span>Rechazar</span>
+                    <strong>Aceptar en Descargas ✓</strong>
+                  </div>
+                </div>
+              </div>
+
+              <div class="stage-accent-bar" role="group" aria-label="Probar color de acento de la isla">
+                <span class="stage-accent-label">ACENTO</span>
+                <button type="button" class="accent-dot is-selected" data-accent-pick="violet" aria-label="Violeta" title="Violeta"></button>
+                <button type="button" class="accent-dot" data-accent-pick="blue" aria-label="Azul" title="Azul"></button>
+                <button type="button" class="accent-dot" data-accent-pick="green" aria-label="Verde" title="Verde"></button>
+                <button type="button" class="accent-dot" data-accent-pick="orange" aria-label="Naranja" title="Naranja"></button>
+                <button type="button" class="accent-dot" data-accent-pick="pink" aria-label="Rosa" title="Rosa"></button>
+                <button type="button" class="accent-dot" data-accent-pick="cyan" aria-label="Cian" title="Cian"></button>
+                <button type="button" class="accent-dot" data-accent-pick="white" aria-label="Blanco" title="Blanco"></button>
+              </div>
+
+              <div class="stage-caption">
+                <span class="stage-status-dot"></span>
+                <span data-stage-caption>Spotify, navegadores y VLC con luz dinámica del álbum</span>
+              </div>
+            </div>
+
+            <div class="stage-progress" aria-hidden="true">
+              <span data-showcase-bar></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03 / FUNCIONES AL DETALLE -->
+    <section class="feature-section section-wrap" id="funciones">
+      <div class="section-heading reveal" data-reveal="up">
+        <div>
+          <span class="section-index">03 — TU DÍA, EN DETALLE</span>
+          <h2>Pequeñas cosas.<br><em>En el momento justo.</em></h2>
+        </div>
+        <p>Cada módulo real de DockFly está pensado para darte contexto útil al instante y replegarse con suavidad cuando sigues trabajando.</p>
+      </div>
+
+      <div class="feature-grid" data-stagger>
+        <article class="feature-card feature-music reveal" data-reveal="scale" data-tilt-card>
+          <div class="card-kicker">01 / MÚSICA Y LUZ DEL ÁLBUM</div>
+          <div class="music-art">
+            <div class="vinyl-frame" data-parallax-speed="-12">
+              <div class="vinyl"><i></i></div>
+            </div>
+            <span>SPOTIFY · NAVEGADORES · VLC</span>
+            <b>Tu música<br>en movimiento.</b>
+            <div class="music-wave" aria-hidden="true">
+              <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+            </div>
+          </div>
+          <p>Ilumina la isla con el color de la portada, salta a cualquier segundo, guarda favoritos o copia canción y artista con clic derecho.</p>
+          <span class="card-arrow" aria-hidden="true">↗</span>
+        </article>
+
+        <article class="feature-card feature-device reveal" data-reveal="scale" data-tilt-card>
+          <div class="card-kicker">02 / BLUETOOTH Y NOTIFICACIONES</div>
+          <div class="device-scene">
+            <div class="device-aura"></div>
+            <div class="device-case" data-parallax-speed="-10">
+              <div class="device-screen">
+                <div class="device-island"></div>
+                <div class="headphones-art"><i></i><b></b><span></span><em></em></div>
+                <span>WH-1000XM5</span>
+                <strong>86%</strong>
+                <div class="device-battery"><i></i><i></i><i></i><i></i><i></i></div>
+              </div>
+            </div>
+            <span class="device-toast">Cascos · USB · Avisos <b>✓</b></span>
+          </div>
+          <p>Batería exacta al conectar tus auriculares Bluetooth, aviso de unidades USB y notificaciones de WhatsApp, Telegram, Discord o Teams.</p>
+          <span class="card-arrow" aria-hidden="true">↗</span>
+        </article>
+
+        <article class="feature-card feature-system reveal" data-reveal="scale" data-tilt-card>
+          <div class="card-kicker">03 / RENDIMIENTO, RUEDA Y CALENDARIO</div>
+          <div class="system-scene">
+            <div class="system-orb"></div>
+            <div class="system-island">
+              <span class="system-light"></span>
+              <span class="system-sound"></span>
+              <span class="system-camera"></span>
+            </div>
+            <div class="system-slider" data-parallax-speed="-8">
+              <span>CPU · RAM</span>
+              <div><i></i></div>
+              <b>58%</b>
+            </div>
+            <div class="system-label">CPU · RAM · Disco · Wi‑Fi Mbps · Calendario</div>
+          </div>
+          <p>Consulta CPU, RAM, disco libre, velocidad Wi‑Fi, batería y calendario mensual, o gira la rueda sobre la isla para subir y bajar el volumen.</p>
+          <span class="card-arrow" aria-hidden="true">↗</span>
+        </article>
+
+        <article class="feature-card feature-cam-mic reveal" data-reveal="scale" data-tilt-card>
+          <div class="card-kicker">04 / TESTIGOS DE CÁMARA Y MICRÓFONO</div>
+          <div class="cammic-scene">
+            <div class="cammic-island" data-parallax-speed="-10">
+              <span class="cammic-pill cam-on"><i></i> Cámara</span>
+              <span class="cammic-pill mic-on"><i></i> Micrófono</span>
+            </div>
+            <div class="cammic-app-card">
+              <span>SUPERVISIÓN EN VIVO</span>
+              <strong>Discord · Teams · Navegador</strong>
+              <small>Aviso inmediato al activar o cerrar</small>
+            </div>
+          </div>
+          <p>Comprueba de un vistazo qué programa está utilizando tu cámara o tu micrófono con indicadores luminosos estilo móvil en Windows.</p>
+          <span class="card-arrow" aria-hidden="true">↗</span>
+        </article>
+
+        <article class="feature-card feature-custom reveal" data-reveal="scale" data-tilt-card>
+          <div class="card-kicker">05 / PERSONALIZACIÓN A TU MEDIDA</div>
+          <div class="custom-scene">
+            <div class="custom-swatches" data-parallax-speed="-8" aria-hidden="true">
+              <i class="sw-violet"></i><i class="sw-blue"></i><i class="sw-green"></i><i class="sw-orange"></i><i class="sw-pink"></i><i class="sw-cyan"></i><i class="sw-white"></i>
+            </div>
+            <div class="custom-curves" aria-hidden="true">
+              <span class="is-on">Suave</span><span>Rebote</span><span>Elástico</span><span>Rápido</span>
+            </div>
+            <div class="custom-bars" aria-hidden="true">
+              <div><span>Opacidad y redondez</span><i><b></b></i></div>
+              <div><span>Separación superior</span><i><b class="short"></b></i></div>
+            </div>
+          </div>
+          <p>Elige entre 7 colores de acento, 4 físicas de animación, opacidad, redondez, páginas activas, arranque con Windows y soltar archivos en la isla.</p>
+          <span class="card-arrow" aria-hidden="true">↗</span>
+        </article>
+
+        <article class="feature-card feature-private reveal" data-reveal="scale" data-tilt-card>
+          <div class="card-kicker">06 / RED LOCAL CON TOKEN ÚNICO</div>
+          <div class="privacy-art">
+            <div class="privacy-lock" aria-hidden="true">⌑</div>
+            <div class="privacy-rings" aria-hidden="true"><i></i><i></i></div>
+            <span>TOKEN DE SESIÓN · LAN</span>
+          </div>
+          <p>Cada código QR genera un token aleatorio en tu Wi‑Fi local: tus envíos de hasta 512 MB nunca pasan por la nube y exigen tu confirmación.</p>
+          <span class="card-arrow" aria-hidden="true">↗</span>
+        </article>
+      </div>
+    </section>
+
+    <!-- 04 / DOCKFLY PORTAL -->
+    <section class="portal-section" id="portal">
+      <div class="portal-copy reveal" data-reveal="left">
+        <span class="section-index">04 — DOCKFLY PORTAL</span>
+        <h2>El móvil<br>toca el borde.<br><em>El archivo llega.</em></h2>
+        <p>Selecciona varias fotos, vídeos o documentos de hasta 512 MB en Android y desliza cada tarjeta hacia el borde izquierdo o derecho para lanzarla directo a la carpeta Descargas de tu PC.</p>
+
+        <ul class="portal-highlights">
+          <li><span>✦</span> Cola multiselección de hasta 512 MB por archivo con vibración háptica</li>
+          <li><span>✦</span> Gesto a izquierda o derecha, Biblioteca local, Historial y soporte 120 Hz</li>
+          <li><span>✦</span> App nativa Android o portal web local incluido al escanear el QR</li>
+        </ul>
+
+        <a class="text-link" href="#descargas">Descargar para Windows y Android <span aria-hidden="true">↗</span></a>
+      </div>
+
+      <div class="portal-demo reveal" data-reveal="right">
+        <div class="demo-label">
+          <span><i class="demo-dot"></i> DEMO INTERACTIVA · HASTA 512 MB</span>
+          <span>ANDROID ↔ BORDES → PC</span>
+        </div>
+
+        <div class="demo-file-picker" role="group" aria-label="Elegir archivo de prueba">
+          <button type="button" class="picker-chip is-selected" data-file-name="foto-verano.jpg" data-file-meta="2,4 MB · JPG" data-file-icon="☼">foto-verano.jpg</button>
+          <button type="button" class="picker-chip" data-file-name="clip-estudio.mp4" data-file-meta="184,0 MB · MP4" data-file-icon="▶">clip-estudio.mp4</button>
+          <button type="button" class="picker-chip" data-file-name="notas-proyecto.pdf" data-file-meta="4,8 MB · PDF" data-file-icon="▤">notas-proyecto.pdf</button>
+        </div>
+
+        <div class="demo-stage">
+          <div class="phone-mock">
+            <div class="phone-edge-glow edge-left" aria-hidden="true"></div>
+            <div class="phone-edge-glow edge-right" aria-hidden="true"></div>
+            <div class="phone-top"><span>9:41</span><i></i></div>
+            <div class="phone-title">Mi DockFly</div>
+            <div class="demo-file" draggable="false" tabindex="0" role="button" aria-label="Arrastra a izquierda o derecha o pulsa para lanzar el archivo al PC">
+              <div class="demo-photo"><span data-demo-icon>☼</span></div>
+              <b data-demo-name>foto-verano.jpg</b>
+              <small data-demo-meta>2,4 MB · JPG</small>
+              <div class="swipe-hint">Desliza a izq. o dcha. <span aria-hidden="true">↔</span></div>
+            </div>
+          </div>
+
+          <div class="flight-path" aria-hidden="true"><i></i><i></i><i></i></div>
+
+          <div class="demo-pc">
+            <div class="demo-pc-screen">
+              <div class="demo-island"><span></span><span></span><span></span></div>
+              <div class="landing-card">
+                <div class="landing-check" aria-hidden="true">✓</div>
+                <b>Archivo entrante</b>
+                <small data-landing-name>foto-verano.jpg</small>
+                <div class="landing-actions">
+                  <span>Rechazar</span>
+                  <strong>Aceptar</strong>
+                </div>
+              </div>
+            </div>
+            <div class="demo-pc-stand"></div>
+          </div>
+
+          <div class="demo-success" aria-live="polite">
+            <span aria-hidden="true">✓</span> <em data-success-text>¡foto-verano.jpg recibido en Descargas!</em>
+          </div>
+        </div>
+
+        <button class="demo-button" type="button">
+          <span aria-hidden="true">↗</span> Probar el lanzamiento
+        </button>
+        <p class="demo-note">Arrastra la tarjeta hacia cualquiera de los dos bordes del móvil, cambia de archivo arriba o pulsa el botón.</p>
+      </div>
+    </section>
+
+    <!-- 05 / CÓMO EMPEZAR EN 3 PASOS -->
+    <section class="steps-section section-wrap" id="pasos" aria-labelledby="pasos-title">
+      <div class="section-heading reveal" data-reveal="up">
+        <div>
+          <span class="section-index">05 — CONFIGURACIÓN EN UN MINUTO</span>
+          <h2 id="pasos-title">Tres pasos.<br><em>Cero fricción.</em></h2>
+        </div>
+        <p>Sin cuentas, sin instalar librerías externas y sin cables: descomprime, escanea el código QR y todo queda unido.</p>
+      </div>
+
+      <div class="steps-timeline" data-scroll-timeline>
+        <div class="timeline-track" aria-hidden="true"><span data-timeline-fill></span></div>
+
+        <article class="step-card reveal" data-reveal="up">
+          <div class="step-badge">01</div>
+          <span class="step-kicker">INSTALACIÓN AUTOCONTENIDA</span>
+          <h3>Extrae en PC e instala en Android</h3>
+          <p>Descomprime el ZIP completo en Windows y abre <strong>DockFly.exe</strong> (.NET 8 incluido). Instala el APK ligero en tu Android 10+.</p>
+        </article>
+
+        <article class="step-card reveal" data-reveal="up">
+          <div class="step-badge">02</div>
+          <span class="step-kicker">QR O ENLACE LOCAL</span>
+          <h3>Conecta en la misma Wi‑Fi</h3>
+          <p>Pulsa «Conectar el móvil» en la isla para escanear el QR desde Android, pegar su enlace local o abrir su portal web desde cualquier móvil.</p>
+        </article>
+
+        <article class="step-card reveal" data-reveal="up">
+          <div class="step-badge">03</div>
+          <span class="step-kicker">LISTO PARA USAR</span>
+          <h3>Desliza, personaliza y controla</h3>
+          <p>Recorre las páginas de música, calendario y rendimiento, ajusta tu color de acento y lanza archivos deslizando al borde izquierdo o derecho.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- 06 / PRIVACIDAD POR DISEÑO -->
+    <section class="privacy-section section-wrap" id="privacidad" aria-labelledby="privacidad-title">
+      <div class="privacy-box reveal" data-reveal="scale">
+        <div class="privacy-copy">
+          <span class="section-index">06 — PRIVACIDAD POR DISEÑO</span>
+          <h2 id="privacidad-title">Tus dispositivos.<br><em>Tu propia red.</em></h2>
+          <p>Tanto la app de Windows como la de Android funcionan íntegramente en local: sin registros de usuario, sin servidores en la nube y con permisos mínimos.</p>
+          <a class="text-link" href="legal.html#privacidad">Consultar detalle técnico de privacidad <span aria-hidden="true">↗</span></a>
+        </div>
+
+        <div class="privacy-pillars" data-stagger>
+          <div class="privacy-item reveal" data-reveal="up">
+            <span class="privacy-item-icon" aria-hidden="true">⌑</span>
+            <div>
+              <h3>Transferencia en LAN con token de sesión</h3>
+              <p>Portal crea un enlace local con token aleatorio de 32 caracteres dentro de tu Wi‑Fi y valida que la conexión proceda de tu red privada.</p>
+            </div>
+          </div>
+
+          <div class="privacy-item reveal" data-reveal="up">
+            <span class="privacy-item-icon" aria-hidden="true">✓</span>
+            <div>
+              <h3>Aprobación previa y vigilancia local</h3>
+              <p>El móvil espera tu confirmación en el PC antes de subir los datos, y Windows supervisa en local qué app usa tu cámara o micrófono.</p>
+            </div>
+          </div>
+
+          <div class="privacy-item reveal" data-reveal="up">
+            <span class="privacy-item-icon" aria-hidden="true">◌</span>
+            <div>
+              <h3>Permisos mínimos y cero rastreo</h3>
+              <p>Android usa el selector nativo del sistema (solo accede a lo que eliges enviar) y esta web no carga analítica, publicidad ni fuentes remotas.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 07 / DESCARGAS -->
+    <section class="closing section-wrap" id="descargas">
+      <div class="closing-orb" aria-hidden="true"></div>
+
+      <div class="closing-head reveal" data-reveal="up">
+        <span class="section-index">07 — EMPIEZA AHORA</span>
+        <h2>Tu escritorio<br><em>se mueve contigo.</em></h2>
+        <p>Descarga las versiones actuales de DockFly para Windows y Android y une ambos dispositivos en segundos.</p>
+      </div>
+
+      <div class="download-grid" data-stagger>
+        <a class="download-card reveal" data-reveal="up" href="downloads.html#windows">
+          <span class="download-platform">WINDOWS · VERSIÓN 10.0</span>
+          <b>Descargar para Windows</b>
+          <small>Windows 10 / 11 (x64) · .NET 8 incluido · ZIP · 72,5 MB</small>
+          <span class="download-icon" aria-hidden="true">↗</span>
+        </a>
+
+        <a class="download-card reveal" data-reveal="up" href="downloads.html#android">
+          <span class="download-platform">ANDROID · VERSIÓN 1.5</span>
+          <b>Descargar para Android</b>
+          <small>Android 10+ · Español / Inglés · 120 Hz · APK · 58,4 MB</small>
+          <span class="download-icon" aria-hidden="true">↗</span>
+        </a>
+      </div>
+
+      <div class="setup-note reveal" data-reveal="up">
+        <span aria-hidden="true">✳</span> Conecta ambos dispositivos a la misma red Wi‑Fi y vincúlalos con el código QR del PC.
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer section-wrap">
+    <div class="footer-top">
+      <div class="footer-brand-col">
+        <a class="brand" href="#top">
+          <span class="brand-logo-wrap">
+            <img src="assets/dockfly-logo.jpg" alt="" width="44" height="44">
+          </span>
+          <span>DockFly</span>
+        </a>
+        <p>Una isla dinámica para Windows conectada a tu móvil Android. Un gesto, y ya estás ahí.</p>
+      </div>
+
+      <div class="footer-nav-group">
+        <div>
+          <span class="footer-heading">PRODUCTO</span>
+          <a href="#isla-viva">La Isla en vivo</a>
+          <a href="#funciones">Funciones</a>
+          <a href="#portal">DockFly Portal</a>
+          <a href="downloads.html">Descargas</a>
+        </div>
+        <div>
+          <span class="footer-heading">LEGAL Y PRIVACIDAD</span>
+          <a href="legal.html#aviso">Aviso legal</a>
+          <a href="legal.html#privacidad">Privacidad</a>
+          <a href="legal.html#cookies">Cookies</a>
+          <a href="legal.html#condiciones">Términos y condiciones</a>
+          <button type="button" class="cookie-manage" data-cookie-open>Preferencias de cookies</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <small>© 2026 DockFly. Hecho para conectar tus dispositivos.</small>
+      <a class="back-top" href="#top">Volver arriba ↑</a>
+    </div>
+
+    <div class="footer-watermark" aria-hidden="true">DOCKFLY</div>
+  </footer>
+
+  <button type="button" class="floating-top" aria-label="Volver arriba" hidden>
+    <svg viewBox="0 0 44 44" aria-hidden="true">
+      <circle class="ring-bg" cx="22" cy="22" r="19"></circle>
+      <circle class="ring-fill" cx="22" cy="22" r="19"></circle>
+    </svg>
+    <span aria-hidden="true">↑</span>
+  </button>
+
+  <section class="cookie-banner" role="dialog" aria-label="Preferencias de cookies" aria-live="polite" hidden>
+    <div class="cookie-copy">
+      <span class="cookie-kicker">TU PRIVACIDAD</span>
+      <h2>Una web ligera. Tú eliges.</h2>
+      <p>Este sitio no carga cookies de analítica ni publicidad. Guardamos en tu navegador tu elección para recordar que ya viste este aviso. <a href="legal.html#cookies">Más información</a></p>
+    </div>
+    <div class="cookie-actions">
+      <button type="button" class="cookie-reject" data-cookie-choice="reject">Rechazar</button>
+      <button type="button" class="cookie-accept" data-cookie-choice="accept">Aceptar</button>
+    </div>
+  </section>
+</body>
+</html>
