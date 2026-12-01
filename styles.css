@@ -3654,6 +3654,62 @@ h1, h2, h3, p, ul {
   font-weight: 600;
 }
 
+.checksum-box {
+  margin-top: 14px;
+  padding: 11px 13px;
+  border-radius: 12px;
+  border: 1px solid rgba(196, 174, 255, 0.16);
+  background: rgba(10, 10, 16, 0.65);
+}
+
+.checksum-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 6px;
+}
+
+.checksum-head span {
+  font-size: 9.5px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  color: var(--purple-soft);
+}
+
+.checksum-copy {
+  padding: 3px 9px;
+  border-radius: 999px;
+  border: 1px solid rgba(196, 174, 255, 0.28);
+  background: rgba(164, 133, 255, 0.1);
+  color: #ebe5ff;
+  font-size: 10.5px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s ease, border-color 0.2s ease;
+}
+
+.checksum-copy:hover {
+  background: rgba(164, 133, 255, 0.22);
+  border-color: rgba(196, 174, 255, 0.55);
+}
+
+.checksum-copy.is-copied {
+  border-color: rgba(113, 228, 161, 0.5);
+  background: rgba(113, 228, 161, 0.14);
+  color: var(--green);
+}
+
+.checksum-code {
+  display: block;
+  font-family: ui-monospace, "Cascadia Mono", "Consolas", monospace;
+  font-size: 10.5px;
+  line-height: 1.45;
+  color: #a9a3b8;
+  word-break: break-all;
+  user-select: all;
+}
+
 .downloads-guide {
   margin-top: 42px;
 }

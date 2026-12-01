@@ -3,6 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
   <meta name="theme-color" content="#08080b">
   <meta name="description" content="Descarga DockFly V10 para Windows 10/11 (x64 autocontenido) y DockFly 1.5 para Android 10+.">
   <meta property="og:type" content="website">
@@ -10,7 +12,9 @@
   <meta property="og:description" content="Paquetes oficiales de DockFly V10 para Windows y DockFly 1.5 para Android.">
   <meta property="og:image" content="assets/dockfly-logo.jpg">
   <title>Descargas — DockFly</title>
-  <link rel="icon" type="image/jpeg" href="assets/dockfly-logo.jpg">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="256x256" href="assets/favicon.png">
+  <link rel="apple-touch-icon" href="assets/favicon.png">
   <link rel="stylesheet" href="styles.css">
   <script defer src="app.js"></script>
 </head>
@@ -87,7 +91,7 @@
 
         <div class="available-meta">
           <span>Windows 10 (2004+) / 11 · x64 (.NET 8 incluido)</span>
-          <span>Paquete ZIP · 72,5 MB</span>
+          <span>Paquete ZIP · 70,1 MB</span>
         </div>
 
         <a class="button button-primary available-button" href="assets/DockFly-Windows-V10.zip" download>
@@ -98,6 +102,14 @@
         <small class="install-hint">
           <strong>Importante:</strong> descomprime el ZIP completo en una carpeta antes de abrir <strong>DockFly.exe</strong>. No requiere instalar .NET aparte, pero debe conservar juntos todos los archivos del paquete.
         </small>
+
+        <div class="checksum-box" aria-label="Verificación de integridad SHA-256 de Windows">
+          <div class="checksum-head">
+            <span>SHA‑256 · INTEGRIDAD DEL PAQUETE</span>
+            <button type="button" class="checksum-copy" data-copy-hash="08aa536837db341fcae56ddc2afd1bf7624839393bae23b133f77c0cc388106d">Copiar hash</button>
+          </div>
+          <code class="checksum-code">08aa536837db341fcae56ddc2afd1bf7624839393bae23b133f77c0cc388106d</code>
+        </div>
       </article>
 
       <article class="available-card reveal" data-reveal="scale" data-tilt-card id="android">
@@ -138,6 +150,14 @@
         <small class="install-hint">
           Abre el archivo APK en tu teléfono para instalarlo. Android puede solicitar permiso puntual para instalar desde tu navegador o gestor de archivos.
         </small>
+
+        <div class="checksum-box" aria-label="Verificación de integridad SHA-256 de Android">
+          <div class="checksum-head">
+            <span>SHA‑256 · INTEGRIDAD DEL PAQUETE</span>
+            <button type="button" class="checksum-copy" data-copy-hash="589a708bbe00bc0398b86ef338922467a325300624ea6777d89368282fadc747">Copiar hash</button>
+          </div>
+          <code class="checksum-code">589a708bbe00bc0398b86ef338922467a325300624ea6777d89368282fadc747</code>
+        </div>
       </article>
     </div>
 

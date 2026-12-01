@@ -573,11 +573,58 @@
       });
     });
 
-    document.querySelectorAll("[data-cookie-open]").forEach((trigger) => {
+      document.querySelectorAll("[data-cookie-open]").forEach((trigger) => {
       trigger.addEventListener("click", (event) => {
         if (trigger instanceof HTMLAnchorElement) event.preventDefault();
         openCookieBanner();
       });
     });
   }
+
+  /* --------------------------------------------------------------------------
+   * 8. Copiado rápido de hashes SHA-256 en el centro de descargas
+   * -------------------------------------------------------------------------- */
+  document.querySelectorAll("[data-copy-hash]").forEach((button) => {
+    button.addEventListener("click", async () => {
+      const hash = button.dataset.copyHash;
+      if (!hash) return;
+
+      let copied = false;
+      if (navigator.clipboard && window.isSecureContext) {
+        try {
+          await navigator.clipboard.writeText(hash);
+          copied = true;
+        } catch {
+          copied = false;
+        }
+      }
+
+      if (!copied) {
+        const temp = document.createElement("textarea");
+        temp.value = hash;
+        temp.setAttribute("readonly", "");
+        temp.style.position = "fixed";
+        temp.style.opacity = "0";
+        document.body.appendChild(temp);
+        temp.select();
+        try {
+          copied = document.execCommand("copy");
+        } catch {
+          copied = false;
+        }
+        temp.remove();
+      }
+
+      if (copied) {
+        const original = button.dataset.originalLabel || button.textContent;
+        button.dataset.originalLabel = original;
+        button.textContent = "✓ Copiado";
+        button.classList.add("is-copied");
+        window.setTimeout(() => {
+          button.textContent = original;
+          button.classList.remove("is-copied");
+        }, 1800);
+      }
+    });
+  });
 })();
