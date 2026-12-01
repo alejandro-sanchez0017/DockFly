@@ -30,5 +30,3 @@ Abre `index.html` directamente en tu navegador o sirve la carpeta con cualquier 
 
 - **Windows V10.0**: `assets/DockFly-Windows-V10.zip` (70,1 MB)
 - **Android 1.5**: `assets/DockFly-Android-1.5.apk` (58,4 MB)
-
-Para publicar una nueva versión, sustituye el archivo correspondiente en `assets/` y actualiza el número de versión y el tamaño en `index.html` y `downloads.html`.
