@@ -1,6 +1,6 @@
 # DockFly Web
 
-Web estática oficial de **DockFly**, diseñada con una estética oscura, violeta y minimalista. Presenta fielmente las funciones reales de **DockFly para Windows (V10)** y **DockFly para Android (1.5)**, con animaciones fluidas vinculadas al scroll, sin dependencias externas ni rastreadores.
+- DockFly la app que empareja tu Windows con Android para transferir archivos y también una isla dinámica reactiva en Windows.
 
 ## Qué refleja de las apps reales
 
