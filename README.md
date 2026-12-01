@@ -14,17 +14,6 @@
   - Cola multiselección de fotos, vídeos y documentos de **hasta 512 MB por archivo**, deslizando la tarjeta al **borde izquierdo o derecho** con vibración háptica y confirmación previa en el PC.
   - **Biblioteca local**, **Historial de envíos**, pantallas a **60 / 90 / 120 Hz**, tema Claro/Oscuro e idioma Español/Inglés.
 
-## Características interactivas de la web
-
-- **Cabecera flotante tipo Isla Dinámica** con indicador activo de sección (*ScrollSpy*).
-- **La Isla en vivo (5 modos + selector de 7 colores de acento)**: escenario *sticky* que transforma la isla entre *Música*, *Avisos*, *Sistema*, *Privacidad* y *Portal* y permite probar en directo los 7 colores de acento reales de la app.
-- **Bento de 6 tarjetas ilustradas con CSS puro** e inclinación 3D reactiva al puntero.
-- **Demo interactiva bidireccional de Portal**: selector de archivos y arrastre físico hacia el **borde izquierdo o derecho** del móvil con destello en ambos laterales y recepción en el PC.
-- **Privacidad por diseño**: sin cookies de analítica ni publicidad y sin fuentes remotas; la preferencia del aviso se guarda únicamente en `localStorage`.
-
-## Cómo abrir
-
-Abre `index.html` directamente en tu navegador o sirve la carpeta con cualquier servidor estático local (por ejemplo, Live Server en VS Code).
 
 ## Paquetes descargables (`assets/`)
 
